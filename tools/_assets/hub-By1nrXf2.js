@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./c-BMCXtpJm.js","./c-BD6GTld4.js","./boot-ClsHcK0u.css","./c-Bla5RXJt.js","./c-DQol3D0R.js"])))=>i.map(i=>d[i]);
+import{n as e,t}from"./c-BD6GTld4.js";t(()=>e(()=>import(`./c-BMCXtpJm.js`),__vite__mapDeps([0,1,2,3,4]),import.meta.url));
