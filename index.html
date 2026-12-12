@@ -64,6 +64,12 @@ h3{font-size:clamp(22px,3.4vw,30px);line-height:1.15}
 .topbar{display:flex;justify-content:space-between;align-items:center;gap:20px}
 .topbar img{height:clamp(44px,7vw,64px);width:auto}
 .topbar span{font-weight:600;font-size:16px;color:var(--sky)}
+.topnav{display:flex;align-items:center;gap:6px}
+.topnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-weight:600;font-size:16px;color:var(--white);text-decoration:none}
+.topnav a:hover{background:rgba(255,255,255,.12)}
+.topnav a[aria-current="page"]{background:var(--orange)}
+@media(max-width:560px){.topnav a{padding:0 10px;font-size:15px}.topbar img{height:38px}}
+
 .hero-body{flex:1;display:flex;flex-direction:column;justify-content:center;padding-block:56px}
 .hero h1{max-width:11em}
 .hero-body .pill{align-self:flex-start}
@@ -156,7 +162,10 @@ dialog ul{padding-left:20px}
   <div class="wrap">
     <div class="topbar">
       <img src="assets/logo-putih.png" alt="Reformasi Organisasi" width="749" height="198">
-      <span>@reformasiorganisasi</span>
+      <nav class="topnav" aria-label="Navigasi utama">
+        <a href="/" aria-current="page">Beranda</a>
+        <a href="/tools/" data-cta="nav-tools">Tools</a>
+      </nav>
     </div>
     <div class="hero-body">
       <span class="pill">Organisasi Reformis</span>
@@ -352,6 +361,7 @@ dialog ul{padding-left:20px}
     <img src="assets/logo-putih.png" alt="Reformasi Organisasi" width="749" height="198" loading="lazy">
     <div class="foot-links">
       <a href="https://www.instagram.com/reformasiorganisasi" rel="noopener">@reformasiorganisasi</a>
+      <a href="/tools/">Tools gratis</a>
       <button class="linkbtn" type="button" data-open="privasi">Kebijakan privasi</button>
     </div>
   </div>
